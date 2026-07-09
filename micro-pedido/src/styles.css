@@ -1,0 +1,109 @@
+.micro-card {
+  background: #ffffff;
+  border-radius: 22px;
+  padding: 24px;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.12);
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: flex-start;
+  margin-bottom: 18px;
+}
+
+.section-header h2 {
+  margin: 8px 0 0;
+  color: #172554;
+}
+
+.section-header p {
+  margin: 0;
+  background: #ede9fe;
+  color: #4c1d95;
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.micro-label {
+  color: #4c1d95;
+  background: #ede9fe;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.pedido-vazio {
+  border: 2px dashed #c4b5fd;
+  border-radius: 18px;
+  padding: 22px;
+  background: #faf5ff;
+  color: #334155;
+}
+
+.pedido-vazio p {
+  margin-bottom: 0;
+}
+
+.pedido-lista {
+  display: grid;
+  gap: 12px;
+}
+
+.pedido-item {
+  background: #f8fafc;
+  border: 2px solid #e0e7ff;
+  border-radius: 16px;
+  padding: 14px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+}
+
+.pedido-item h3 {
+  margin: 0 0 6px;
+  color: #172554;
+}
+
+.pedido-item p {
+  margin: 0;
+  color: #15803d;
+  font-weight: 700;
+}
+
+.pedido-item button {
+  border: none;
+  background: #b91c1c;
+  color: white;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pedido-item button:hover {
+  background: #7f1d1d;
+}
+
+.total-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 18px;
+  padding: 18px;
+  background: #172554;
+  color: #ffffff;
+  border-radius: 18px;
+}
+
+.total-box span {
+  font-weight: 700;
+}
+
+.total-box strong {
+  font-size: 22px;
+}

@@ -1,0 +1,9 @@
+{
+  "name": "container-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "webpack serve --mode development --port 3000 --open",
+    "build": "webpack --mode production"
+  }
+}

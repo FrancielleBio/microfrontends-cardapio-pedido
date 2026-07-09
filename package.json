@@ -1,0 +1,31 @@
+{
+  "name": "microfrontends-cardapio-pedido",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Monorepo com Container App, Micro Cardápio e Micro Pedido usando React e Webpack Module Federation.",
+  "scripts": {
+    "install:all": "npm install --workspaces",
+    "start": "concurrently \"npm run start --workspace micro-cardapio\" \"npm run start --workspace micro-pedido\" \"npm run start --workspace container-app\"",
+    "build": "npm run build --workspaces"
+  },
+  "workspaces": [
+    "container-app",
+    "micro-cardapio",
+    "micro-pedido"
+  ],
+  "dependencies": {
+    "@babel/core": "^7.26.0",
+    "@babel/preset-env": "^7.26.0",
+    "@babel/preset-react": "^7.26.3",
+    "babel-loader": "^9.2.1",
+    "concurrently": "^9.1.2",
+    "css-loader": "^7.1.2",
+    "html-webpack-plugin": "^5.6.3",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "style-loader": "^4.0.0",
+    "webpack": "^5.97.1",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^5.2.0"
+  }
+}

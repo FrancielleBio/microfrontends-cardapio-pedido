@@ -1,0 +1,9 @@
+{
+  "name": "micro-cardapio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "webpack serve --mode development --port 3001",
+    "build": "webpack --mode production"
+  }
+}
